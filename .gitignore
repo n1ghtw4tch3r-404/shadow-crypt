@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+shadowcrypt.log
+
+# Encrypted files
+*.enc
+*.dec
+
+# Configuration (NEVER commit real config!)
+config.py
+.env
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
