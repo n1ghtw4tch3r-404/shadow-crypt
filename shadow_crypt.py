@@ -2,7 +2,7 @@
 """
 ShadowCrypt - Personal Encryption Utility
 Author: n1ghtw4tch3r_404
-Version: 1.0.0
+Version: 1.2.0
 
 A simple encryption tool for securing personal files.
 """
